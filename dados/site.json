@@ -12,6 +12,10 @@
         {
           "nome": "Alimentos ",
           "foto": "/imagens/mexico.jpg"
+        },
+        {
+          "nome": "Entretenimento ",
+          "foto": "/imagens/oip-1-.webp"
         }
       ]
     }
