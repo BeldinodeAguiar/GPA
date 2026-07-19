@@ -2,7 +2,7 @@ backend:
   name: github
   repo: BeldinodeAguiar/GPA
   branch: main
-  base_url: https://gpa.beldinoaguiar879.workers.dev
+  base_url: https://gpa.blliacs.workers.dev
 
 media_folder: "imagens"
 public_folder: "/imagens"
