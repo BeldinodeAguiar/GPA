@@ -1,1 +1,9 @@
-{ "blocos": [] }
+{
+  "blocos": [
+    {
+      "pagina": "Loja",
+      "nome": "comida",
+      "slug": "comida"
+    }
+  ]
+}
