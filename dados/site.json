@@ -8,6 +8,10 @@
         {
           "foto": "/imagens/oip.webp",
           "nome": "Tecnologia "
+        },
+        {
+          "nome": "Alimentos ",
+          "foto": "/imagens/mexico.jpg"
         }
       ]
     }
