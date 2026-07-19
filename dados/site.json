@@ -1,7 +1,7 @@
 {
   "blocos": [
     {
-      "pagina": "Loja",
+      "pagina": "index",
       "nome": "comida",
       "slug": "comida"
     }
